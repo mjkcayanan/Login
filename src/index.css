@@ -1,0 +1,48 @@
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(68, 67, 68);
+}
+
+.card {
+  padding: 20px;
+  width: 320px;
+  border-radius: 50px;
+  background: rgba(223, 174, 41, 0.9);
+  box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.3);
+  border-style :double
+}
+
+
+.input {
+  width: 93.5%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  width: 100%;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.error {
+  color: rgb(88, 1, 1);
+  font-size: 14px;
+}
+
+.app {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.app::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(170, 129, 236, 0.45);
+  z-index: -1;
+}
